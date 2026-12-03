@@ -1,0 +1,51 @@
+{
+  "name": "The Circus",
+  "est": "2026",
+  "categories": [
+    "LONG READ",
+    "BOOK",
+    "WATCH",
+    "APP",
+    "NEWS",
+    "ZAGREB",
+    "CROATIA",
+    "TECH",
+    "MISC",
+    "QUOTE"
+  ],
+  "pages": {
+    "home": {
+      "title": "THE CIRCUS — editions archive",
+      "og_title": "The Circus — editions archive",
+      "heading": "The Circus — editions archive",
+      "description": "The Circus is a monthly curation of long reads, books, films, apps, tech, and Zagreb finds — intentional picks in a sea of noise.",
+      "og_description": "A monthly curation of long reads, books, films, apps, tech, and Zagreb finds. Intentional picks in a sea of noise.",
+      "rail_desc": "A monthly curation of long reads, books, films, apps, tech, and Zagreb finds.",
+      "hidden_note": "Inside every edition: long reads, books, films to watch, apps, news, Zagreb, Croatia, tech, misc, and a quote.",
+      "archive_heading": "EDITIONS ARCHIVE",
+      "footer": {
+        "intro": "curation by <strong>merlin</strong>",
+        "accent": "updated monthly"
+      }
+    },
+    "cvarci": {
+      "eyebrow": "SHORT READS · LINKS · THOUGHTS",
+      "heading": "Čvarci",
+      "description": "Weekly reading bites, short stories, and small things worth keeping from The Circus.",
+      "rail_desc": "Small things from the week’s reading pile.",
+      "colophon": "WEEKLY NOTES · EST. 2026",
+      "feed_label": "Weekly bites",
+      "footer": {
+        "intro": "have something cool? send me a text",
+        "accent": "one bite at a time"
+      }
+    },
+    "edition": {
+      "colophon": "EST. 2026 · ZAGREB",
+      "footer": {
+        "intro": "have something cool? send me a text",
+        "accent": "stay hungry, stay foolish"
+      }
+    }
+  }
+}

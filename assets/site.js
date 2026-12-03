@@ -12,16 +12,12 @@
 
     /* ---------- editions ---------- */
 
-    // Newest first.
-    var EDITIONS = [
-        { file: "november-2026-1.html", title: "#07 — Never enough hope", month: "November 2026", number: 7 },
-        { file: "october-2026-2.html", title: "#06 — China, brain rot, and regrets of the dying", month: "October 2026", number: 6 },
-        { file: "october-2026-1.html", title: "#05 — High Agency, Basic Economics & Maksimir", month: "Mid October 2026", number: 5 },
-        { file: "september-2026-2.html", title: "#04 — Politics, economics, babies.", month: "September 2026", number: 4 },
-        { file: "september-2026-1.html", title: "#03 — Adler, movie maps and a very cool restaurant.", month: "Mid September 2026", number: 3 },
-        { file: "august-2026.html", title: "#02 — Complex Systems, Mating Strategies, & Pursuit of Greatness", month: "August 2026", number: 2 },
-        { file: "july-2026.html", title: "#01 — Peopling, MSG Surveillance, & Modern Sensitivity", month: "July 2026", number: 1 }
-    ];
+    // Generated from content/editions/*.json by scripts/build.py — newest first.
+    var EDITIONS = window.CIRCUS_EDITIONS || [];
+
+    if (!EDITIONS.length && window.console) {
+        window.console.warn("The Circus: assets/editions.js did not load — archive search and prev/next are off.");
+    }
 
     function normalize(value) {
         return String(value)

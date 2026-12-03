@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            var mode = 'system';
+            try { mode = localStorage.getItem('circus-theme') || 'system'; } catch (e) {}
+            var dark = mode === 'dark' ||
+                (mode === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+            d.setAttribute('data-theme', dark ? 'dark' : 'light');
+            d.setAttribute('data-theme-mode', mode);
+            window.setTimeout(function () {
+                if (!d.hasAttribute('data-js-ready')) { d.classList.remove('js'); }
+            }, 2000);
+        })();
+    </script>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+    <title>#08 — The wanderer&#x27;s dividend — The Circus</title>
+    <meta name="description" content="November 2026 edition of The Circus: The wanderer&#x27;s dividend. Long reads, books, films, apps, tech, and Zagreb finds.">
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=81bdae5716">
+    <link rel="icon" href="../assets/favicon.ico?v=81bdae5716" sizes="16x16 32x32 48x48">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=81bdae5716">
+    <link rel="stylesheet" href="../assets/styles.css?v=81bdae5716">
+    <script src="../assets/editions.js?v=81bdae5716" defer></script>
+    <script src="../assets/site.js?v=81bdae5716" defer></script>
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="The Circus">
+    <meta property="og:title" content="#08 — The wanderer&#x27;s dividend">
+    <meta property="og:description" content="November 2026 edition of The Circus: The wanderer&#x27;s dividend. Long reads, books, films, apps, tech, and Zagreb finds.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="#08 — The wanderer&#x27;s dividend">
+    <meta name="twitter:description" content="November 2026 edition of The Circus: The wanderer&#x27;s dividend. Long reads, books, films, apps, tech, and Zagreb finds.">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <svg class="seal-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<symbol id="seal-star-8" viewBox="0 0 1000 1000"><g transform="translate(500 500) scale(1.22) translate(-500 -500)"><g transform="translate(500, 500) rotate(0)"><g transform="scale(1.387755102040816)"><g transform="rotate(0) scale(1)"><path d="M 245 0 C 232.75 -19.6, 64.30894471282713 0.28658318608052014, 46.60176929846252 15.141832724372422 C 52.19547853332919 37.56799862485054, 176.77811449583655 152.6637505608221, 198.20916362186213 144.00738681165592 C 199.8192963857015 120.95028438132415, 51.85857979266295 38.03169996053306, 28.801477362331184 39.64183272437243 C 20.14511361316501 61.072881850398005, 53.28299772138402 227.41513725744596, 75.70916362186213 233.0088464923126 C 90.56441316015403 215.30167107794801, 19.600000000000005 61.25, 3.0003846579110155e-15 49 C -19.599999999999998 61.25, -90.564413160154 215.30167107794804, -75.7091636218621 233.00884649231264 C -53.282997721383985 227.415137257446, -20.145113613165 61.072881850398005, -28.801477362331177 39.64183272437243 C -51.858579792662944 38.03169996053306, -199.81929638570148 120.95028438132418, -198.2091636218621 144.00738681165595 C -176.77811449583652 152.6637505608221, -52.19547853332918 37.567998624850546, -46.60176929846252 15.141832724372428 C -64.30894471282713 0.2865831860805237, -232.75 -19.599999999999973, -245 3.0003846579110155e-14 C -232.75 19.60000000000003, -64.30894471282713 -0.2865831860805095, -46.60176929846253 -15.141832724372417 C -52.195478533329194 -37.56799862485053, -176.77811449583655 -152.66375056082205, -198.20916362186213 -144.0073868116559 C -199.8192963857015 -120.95028438132412, -51.85857979266296 -38.03169996053305, -28.801477362331187 -39.64183272437242 C -20.145113613165016 -61.072881850398005, -53.282997721384035 -227.41513725744596, -75.70916362186215 -233.0088464923126 C -90.56441316015405 -215.30167107794801, -19.600000000000012 -61.24999999999999, -9.001153973733046e-15 -49 C 19.59999999999999 -61.25000000000001, 90.56441316015398 -215.30167107794804, 75.70916362186207 -233.00884649231264 C 53.28299772138396 -227.415137257446, 20.145113613164995 -61.072881850398005, 28.801477362331173 -39.64183272437243 C 51.85857979266294 -38.03169996053306, 199.81929638570148 -120.95028438132421, 198.2091636218621 -144.00738681165598 C 176.77811449583652 -152.66375056082214, 52.19547853332918 -37.56799862485056, 46.60176929846252 -15.141832724372437 C 64.30894471282713 -0.2865831860805379, 232.75 19.599999999999945, 245 -6.000769315822031e-14 Z"/></g></g></g></g></symbol>
+    </svg>
+
+    <div class="page">
+        <div class="container">
+            <div class="shell">
+                <aside class="rail">
+
+            <header class="masthead">
+                <svg class="masthead-svg" width="220" height="220" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <circle class="masthead-ring masthead-ring--outer" cx="150" cy="150" r="140" stroke-width="3"/>
+                    <circle class="masthead-ring masthead-ring--inner" cx="150" cy="150" r="80" stroke-width="2"/>
+                    <circle class="masthead-disc" cx="150" cy="150" r="70"/>
+
+                    <g class="spinning-ring">
+                        <defs>
+                            <path id="topCircle" d="M 30, 150 A 120, 120 0 0, 1 270, 150" fill="none"/>
+                            <path id="bottomCircle" d="M 270, 150 A 120, 120 0 0, 1 30, 150" fill="none"/>
+                        </defs>
+
+                        <text class="masthead-arc">
+                            <textPath href="#topCircle" startOffset="50%" text-anchor="middle"> LONG READ  •  BOOK  •  WATCH  •  APP  •  TECH </textPath>
+                        </text>
+
+                        <text class="masthead-arc">
+                            <textPath href="#bottomCircle" startOffset="50%" text-anchor="middle"> NEWS  •  ZAGREB  •  CROATIA  •  MISC •  QUOTE </textPath>
+                        </text>
+                    </g>
+
+                    <g class="wordmark">
+                        <text class="masthead-word" x="150" y="145" text-anchor="middle">THE</text>
+                        <text class="masthead-word" x="150" y="170" text-anchor="middle">CIRCUS</text>
+                    </g>
+                </svg>
+            </header>
+                <a class="rail-back" href="../index.html">← BACK TO ARCHIVE</a>
+                <a class="rail-stream-link" href="../cvarci.html">WEEKLY NOTES · ČVARCI →</a>
+                <nav class="edition-nav" data-edition-nav aria-label="Other editions"></nav>
+                    <div class="rail-foot">
+                        <button type="button" class="bar-btn" data-search-open aria-haspopup="dialog">SEARCH <kbd>/</kbd></button>
+                        <button type="button" class="bar-btn" data-theme-toggle aria-label="Colour theme: auto">AUTO</button>
+                    </div>
+                    <p class="rail-colophon">EST. 2026 · ZAGREB</p>
+                </aside>
+
+                <div class="content">
+
+            <h1 class="visually-hidden">The Circus — #08 — The wanderer's dividend</h1>
+
+            <main id="main">
+
+                <div class="edition-mark">
+                    <svg class="seal-svg" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false">
+                    <use href="#seal-star-8"></use>
+                    </svg>
+                    <p class="edition-number">EDITION No. 08 · NOVEMBER 2</p>
+                </div>
+
+            <div class="sections">
+        <section class="section reveal">
+            <p class="eyebrow">LONG READ</p>
+            <h2 class="section-title"><a href="https://www.makingsoftware.com/chapters/how-a-screen-works" rel="noopener noreferrer" target="_blank">How a Screen Works</a></h2>
+            <p class="copy">This whole book is a gem, even though most of the chapters are either unfinished or paywalled. You can put in your email to be notified when the next free chapter drops, though.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">BOOK READ</p>
+            <h2 class="section-title"><a href="https://archive.org/details/artofdoingscienc0000rich" rel="noopener noreferrer" target="_blank">The Art of Doing Science and Engineering — Richard Hamming</a></h2>
+            <p class="copy">A book about learning how to think and direct your actions towards making significant discoveries about yourself and the world.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">WATCH</p>
+            <h2 class="section-title"><a href="https://youtu.be/eFuMRW-H344?si=Jqy3kzXINrUfdFdp" rel="noopener noreferrer" target="_blank">How F1's broadcast data evolved</a></h2>
+            <p class="copy">For my fellow F1 fans, ChainBear is a must follow. This is a deep dive into how the data presentation during broadcasts evolved in the sport.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">APP · MAC</p>
+            <h2 class="section-title">Vibe by Mistral · Mac</h2>
+            <p class="copy">I got a code for one month of Mistral's AI subscription. I am testing what France (or, the entire EU) can do in the AI space. Liking it so far.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">NEWS</p>
+            <h2 class="section-title"><a href="https://humanprogress.org/fcc-conditionally-approves-spacexs-data-center-satellites/" rel="noopener noreferrer" target="_blank">FCC conditionally approves SpaceX's data center satellites</a></h2>
+            <p class="copy">Not sure if I should be happy because of this. The main concern should be privacy, I guess. It will probably be great for the average consumer as SpaceX will soon compete with AT&amp;T, Verizon and the other big boys (and, hopefully, Telemach) and those guys will have to up their game. The magic of capitalism.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">ZAGREB</p>
+            <h2 class="section-title"><a href="https://www.index.hr/food/clanak/bili-smo-na-fuliranju-i-provjerili-sto-se-jede-na-kucicama-i-koliko-to-sve-kosta/2863512.aspx" rel="noopener noreferrer" target="_blank">What to eat at Fuliranje, and what it costs</a></h2>
+            <p class="copy">Food guide for Fuliranje. Send to the women in your life.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">CROATIA</p>
+            <h2 class="section-title"><a href="https://www.croatiaweek.com/croatian-boogie-lab-opens-new-york-manhattan/" rel="noopener noreferrer" target="_blank">Croatian Boogie Lab opens in New York</a></h2>
+            <p class="copy">There was a Boogie in New York!!!!! Looking sexy. Send to the women in your life.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">TECH</p>
+            <h2 class="section-title"><a href="https://dles.aukspot.com/" rel="noopener noreferrer" target="_blank">DLES — games that work the brain</a></h2>
+            <p class="copy">I'll sneak this into tech. A (really) big list of games that work the brain. Just to shine some light on those that are not Krillion or Dokle or Plain.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">MISC</p>
+            <h2 class="section-title"><a href="https://www.notboring.co/p/sci-fi-idea-bank" rel="noopener noreferrer" target="_blank">The Sci-Fi Idea Bank</a></h2>
+            <p class="copy">This guy made a spreadsheet that keeps track of which invention was first mentioned in a sci-fi piece and which haven't yet been made.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">QUOTE</p>
+            <p class="copy">Not really a quote, but a girl whose blog I am reading coined a new term and I loved it.</p>
+            <blockquote class="quote"><p>“I call this the wanderer's dividend: the benefit we receive from somebody else's willingness to do something uncertain. …… Thus, consumption can also be a form of production: the person who visits an unfamiliar restaurant consumes a meal but, if they subsequently tell somebody about it, also produces a little bit of knowledge about the world.”</p></blockquote>
+            <p class="quote-attribution">— anonymous</p>
+        </section>
+            </div>
+
+            </main>
+
+            <footer class="site-footer">
+                <p>
+                    have something cool? send me a text<br>
+                    <span class="accent">stay hungry, stay foolish</span>
+                </p>
+            </footer>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "number": 6,
+  "slug": "october-2026-2",
+  "month": "October 2026",
+  "label": "OCTOBER 2",
+  "eyebrow": "",
+  "archive_note": "Second October",
+  "title": "China, brain rot, and regrets of the dying",
+  "description": "October 2026 edition of The Circus: China, brain rot, and regrets of the dying. Long reads, books, films, apps, tech, and Zagreb finds.",
+  "seal": "seal-october-2",
+  "lede": "October, part two. The same sea of noise, with a few more things worth fishing out.",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "How China became rich",
+      "url": "https://www.worksinprogress.news/p/how-china-became-rich",
+      "note": "A piece on how China went from poor to rich, and what actually drove the growth. Notice how their governments are run like businesses."
+    },
+    {
+      "category": "BOOK READ",
+      "title": "Top Five Regrets of the Dying — Bronnie Ware",
+      "url": "https://www.penguinrandomhouse.com/books/598780/top-five-regrets-of-the-dying-by-bronnie-ware/",
+      "note": "A palliative nurse's account of what people wished they had done differently at the end of their lives. The book gets too spirital near the end and that's generally not my cup of tea, but it's still a good read. Alternatively, just google the top five things."
+    },
+    {
+      "category": "WATCH",
+      "title": "How to Avoid AI Brain Rot",
+      "url": "https://youtu.be/uXC7OuCas2Q?si=PenHeU-Sc6E9prfu",
+      "note": "A talk by Miles Cranmer on using AI to extend your thinking instead of replacing it. This one is for Mateo."
+    },
+    {
+      "category": "APP · MAC / IPHONE",
+      "title": "Google AI Edge Foresight (Mac) & Crumbs (iPhone)",
+      "note": "Mac: [Google AI Edge Foresight](https://developers.google.com/edge/foresight). A Mac app from Google that uses its model to locally transcribe audio. Horrible naming, though. iPhone: [Crumbs: Spasi hranu](https://apps.apple.com/hr/app/crumbs-spasi-hranu/id6504109863?l=hr). A local app that helps rescue surplus food from restaurants and bakeries across Zagreb at a discount before it goes to waste."
+    },
+    {
+      "category": "NEWS",
+      "title": "The Nobel Prize in Physiology or Medicine 2026 — Press release",
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+      "note": "A lot to choose from this month. The “protests” in Milan/Paris, politics etc. My lady told me about this, though. This year's prize goes to work on using light to manipulate neurons in the brain."
+    },
+    {
+      "category": "ZAGREB",
+      "title": "Ing-Grad and Allegheny Park Residence build a new tower complex",
+      "url": "https://www.poslovni.hr/kompanije/ing-grad-s-allegheny-park-residenceom-usuglasio-ugovor-vrijedan-50-milijuna-eura-4560870",
+      "note": "Ing-Grad has agreed the key terms of a roughly €50 million contract to build the first tower of the Allegheny Park residential complex in Zagreb. The renders look nice, the number of planned apartments is absurd. These are the same investors who are building then new complex near Remiza."
+    },
+    {
+      "category": "CROATIA",
+      "title": "Rož 100: pizza, kava, automobili",
+      "url": "https://www.journal.hr/lifestyle/gastro/roz-100-pizza-kava-automobili/",
+      "note": "A veeery cool pizzeria and coffee spot near Opatija that doubles as a showroom for sexy cars."
+    },
+    {
+      "category": "TECH",
+      "title": "Flock is using trademark law to silence critics",
+      "url": "https://expression.fire.org/p/flock-is-using-trademark-law-to-silence",
+      "note": "FIRE on how Flock Safety, the licence-plate-reader company, has been using trademark complaints against people who criticise or map its cameras. Comically ironic - we can map you, but you cannot map us."
+    },
+    {
+      "category": "MISC",
+      "title": "J.K. Rowling follow-up essay",
+      "url": "https://www.jkrowling.com/opinions/an-update-to-my-essay-of-june-2020/",
+      "note": "J.K. Rowling's has been uniquely positioned to defend the right to freedom of speech. I am glad she is also uniquely positioned to defend women's rights, too."
+    },
+    {
+      "category": "QUOTE",
+      "quote": "“Aristotle said that some people were only fit to be slaves. I do not contradict him. But I reject slavery because I see no men fit to be masters.”",
+      "attribution": "— C.S. Lewis"
+    }
+  ]
+}

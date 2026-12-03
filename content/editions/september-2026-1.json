@@ -1,0 +1,74 @@
+{
+  "number": 3,
+  "slug": "september-2026-1",
+  "month": "Mid September 2026",
+  "label": "",
+  "eyebrow": "",
+  "archive_note": "First September",
+  "title": "Adler, movie maps and a very cool restaurant.",
+  "description": "September 2026 edition of The Circus: #03 — Adler, movie maps and a very cool restaurant. Long reads, books, films, apps, tech, and Zagreb finds.",
+  "seal": "seal-september-1",
+  "lede": "Finding the genuinely interesting acts amid all the spectacle. Creating an intentional curation in a sea of noise.",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "Ordinary Abundance",
+      "url": "https://ordinaryabundance.com/?ueid=700e7a19033b3e05077d537e4201fb84&utm_source=Sailthru&utm_medium=email&utm_campaign=2026-08-15%20Installer%20140&utm_term=Installer",
+      "note": "A nice, relaxing walk through inventions that changed daily life for humanity."
+    },
+    {
+      "category": "BOOK",
+      "title": "The Courage to Be Disliked",
+      "url": "https://www.goodreads.com/en/book/show/43306206-the-courage-to-be-disliked",
+      "note": "I read this book in the airport and the plane on the way back from Copenhagen this year. A dialogue between a philosopher and a young man exploring Adlerian psychology. A very accessible, easily digestible approach to Adlerian principles."
+    },
+    {
+      "category": "WATCH",
+      "title": "\n                                    The Fastest Way to Board a Plane Feels Like the Slowest",
+      "url": "https://youtu.be/oAHbLRjF0vo?si=ZSr6WxQQoqIDxbMb",
+      "note": "Honestly, every CGP Grey video could have been here. This one is fun and explains a great solution to a very mundane problem."
+    },
+    {
+      "category": "APP",
+      "title": "Compression & Sunlight Tracking: [Clop (Mac)](https://lowtechguys.com/clop/) & [Sun Day Tracker (iPhone)](https://apps.apple.com/hr/app/sun-day-tracker/id6748545544)",
+      "note": "On Mac, Clop is an intelligent image compression tool. Drop images and watch it optimize them without losing quality—simple, fast, and actually useful.\n\nOn iPhone, Sun Day Tracker is an app made by Jack Dorsey (the founder of Twitter). It helps you track daylight hours and measure the amount of vitamin D intake in your day (one of the most important things is getting enough sunlight!!!)"
+    },
+    {
+      "category": "NEWS",
+      "title": "Revolut Confirms Sensitive Customer Data Breach",
+      "url": "https://www.reuters.com/legal/litigation/revolut-confirms-sensitive-customer-data-breach-falling-fake-government-requests-2026-09-12/",
+      "note": "The fintech company disclosed a significant data breach affecting customer information after falling for fake government requests. Another reminder that no company, no matter how tech-forward, is immune to social engineering. Another reminder that KYC laws easily backfire, and often times do not work at all."
+    },
+    {
+      "category": "ZAGREB",
+      "title": "Pink Pig Zagreb",
+      "url": "https://vogueadria.com/hr/pink-pig-zagreb/",
+      "note": "This was brought to my attention by a friend (J) and this article shows the atmosphere really well. Read the story about Maki and her approach to food and sharing her tradition. I will try to book this some time in the near future."
+    },
+    {
+      "category": "CROATIA",
+      "title": "Croatian Drone Company Orqa and US Army FPV Drones",
+      "url": "https://www.croatiaweek.com/croatian-drone-company-orqa-us-army-fpv-drones/",
+      "note": "A Croatian tech success story. Orqa is making waves in the FPV drone space. We produce drones for an invantry division of the US Army. Kind of crazy to say, at least to me."
+    },
+    {
+      "category": "TECH",
+      "title": "Movie Scene Map",
+      "url": "https://moviescenemap.com/",
+      "note": "A great fucking idea. Please scroll through Croatia and the region."
+    },
+    {
+      "category": "MISC",
+      "title": "Learning by Writing",
+      "url": "https://www.cold-takes.com/learning-by-writing/",
+      "note": "A reflection on how the act of writing clarifies thinking. You don't really know what you think until you try to write it down. Useful for anyone trying to make sense of the world."
+    },
+    {
+      "category": "QUOTE",
+      "quote": "\"This was the closest I've been to facing death, and I hope it's the closest I get for a few more decades. Having lived through it, I can now say this to you with a bit more certainty than when death was a useful, but purely intellectual concept. No one wants to die. Even people who want to go to heaven don't want to die to get there. Yet, death is the destination we all share. No one has ever escaped it, and that is as it should be because death is very likely the single best invention of life. It's life's change agent. It clears out the old to make way for the new. Right now, the new is you, but someday not too long from now, you will gradually become the old and be cleared away. Sorry to be so dramatic, but it's quite true. Your time is limited, so don't waste it living someone else's life. Don't be trapped by dogma, which is living with the results of other people's thinking. Don't let the noise of others opinions drowned out your own inner voice, and most important, have the courage to follow your heart and intuition. They somehow already know what you truly want to become. Everything else is secondary.\"",
+      "attribution": "— Steve Jobs"
+    }
+  ]
+}

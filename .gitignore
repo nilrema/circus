@@ -1,2 +1,5 @@
 .DS_Store
 *.swp
+__pycache__/
+seal-preview.png
+seal-preview.svg

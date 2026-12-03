@@ -1,0 +1,75 @@
+{
+  "number": 8,
+  "slug": "november-2026-2",
+  "month": "November 2026",
+  "label": "NOVEMBER 2",
+  "eyebrow": "",
+  "archive_note": "Second November",
+  "title": "The wanderer's dividend",
+  "description": "November 2026 edition of The Circus: The wanderer's dividend. Long reads, books, films, apps, tech, and Zagreb finds.",
+  "seal": "seal-star-8",
+  "lede": "",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "How a Screen Works",
+      "url": "https://www.makingsoftware.com/chapters/how-a-screen-works",
+      "note": "This whole book is a gem, even though most of the chapters are either unfinished or paywalled. You can put in your email to be notified when the next free chapter drops, though."
+    },
+    {
+      "category": "BOOK READ",
+      "title": "The Art of Doing Science and Engineering — Richard Hamming",
+      "url": "https://archive.org/details/artofdoingscienc0000rich",
+      "note": "A book about learning how to think and direct your actions towards making significant discoveries about yourself and the world."
+    },
+    {
+      "category": "WATCH",
+      "title": "How F1's broadcast data evolved",
+      "url": "https://youtu.be/eFuMRW-H344?si=Jqy3kzXINrUfdFdp",
+      "note": "For my fellow F1 fans, ChainBear is a must follow. This is a deep dive into how the data presentation during broadcasts evolved in the sport."
+    },
+    {
+      "category": "APP · MAC",
+      "title": "Vibe by Mistral · Mac",
+      "note": "I got a code for one month of Mistral's AI subscription. I am testing what France (or, the entire EU) can do in the AI space. Liking it so far."
+    },
+    {
+      "category": "NEWS",
+      "title": "FCC conditionally approves SpaceX's data center satellites",
+      "url": "https://humanprogress.org/fcc-conditionally-approves-spacexs-data-center-satellites/",
+      "note": "Not sure if I should be happy because of this. The main concern should be privacy, I guess. It will probably be great for the average consumer as SpaceX will soon compete with AT&T, Verizon and the other big boys (and, hopefully, Telemach) and those guys will have to up their game. The magic of capitalism."
+    },
+    {
+      "category": "ZAGREB",
+      "title": "What to eat at Fuliranje, and what it costs",
+      "url": "https://www.index.hr/food/clanak/bili-smo-na-fuliranju-i-provjerili-sto-se-jede-na-kucicama-i-koliko-to-sve-kosta/2863512.aspx",
+      "note": "Food guide for Fuliranje. Send to the women in your life."
+    },
+    {
+      "category": "CROATIA",
+      "title": "Croatian Boogie Lab opens in New York",
+      "url": "https://www.croatiaweek.com/croatian-boogie-lab-opens-new-york-manhattan/",
+      "note": "There was a Boogie in New York!!!!! Looking sexy. Send to the women in your life."
+    },
+    {
+      "category": "TECH",
+      "title": "DLES — games that work the brain",
+      "url": "https://dles.aukspot.com/",
+      "note": "I'll sneak this into tech. A (really) big list of games that work the brain. Just to shine some light on those that are not Krillion or Dokle or Plain."
+    },
+    {
+      "category": "MISC",
+      "title": "The Sci-Fi Idea Bank",
+      "url": "https://www.notboring.co/p/sci-fi-idea-bank",
+      "note": "This guy made a spreadsheet that keeps track of which invention was first mentioned in a sci-fi piece and which haven't yet been made."
+    },
+    {
+      "category": "QUOTE",
+      "note": "Not really a quote, but a girl whose blog I am reading coined a new term and I loved it.",
+      "quote": "“I call this the wanderer's dividend: the benefit we receive from somebody else's willingness to do something uncertain. …… Thus, consumption can also be a form of production: the person who visits an unfamiliar restaurant consumes a meal but, if they subsequently tell somebody about it, also produces a little bit of knowledge about the world.”",
+      "attribution": "— anonymous"
+    }
+  ]
+}

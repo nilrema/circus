@@ -1,0 +1,74 @@
+{
+  "number": 5,
+  "slug": "october-2026-1",
+  "month": "October 2026",
+  "label": "OCTOBER 1",
+  "eyebrow": "MID OCTOBER 2026",
+  "archive_note": "First October",
+  "title": "High Agency, Basic Economics & Maksimir",
+  "description": "October 2026 edition of The Circus: High Agency, Basic Economics & Maksimir. Long reads, books, films, apps, tech, and Zagreb finds.",
+  "seal": "seal-october",
+  "lede": "October is here. Sorry for the late mid-month release, work was hectic and now I am in Milano.",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "High Agency",
+      "url": "https://www.highagency.com/",
+      "note": "A deep dive into high agency — the refusal to accept constraints as given and the drive to bend reality to achieve what matters."
+    },
+    {
+      "category": "BOOK READ",
+      "title": "Basic Economics — Thomas Sowell",
+      "url": "https://www.goodreads.com/book/show/3023.Basic_Economics",
+      "note": "A citizen's guide to how economies really work, completely free of jargon and graphs, good reading for understanding human incentives and unintended consequences."
+    },
+    {
+      "category": "WATCH",
+      "title": "The influence of your phone addiction",
+      "url": "https://youtu.be/KHd-luu3M8s?si=fVmqfeRU3wBIVyi8&t=18",
+      "note": "Listen to how addicted you are to your screen (ironically, while watching on your screen).Other than the fact that this topic is extremely important and awareness should be raised, this guy is just very easy to listen to and follow."
+    },
+    {
+      "category": "APP · MAC / IPHONE",
+      "title": "PlainWalk (iPhone) & Unwall (Mac)",
+      "note": "iPhone: [PlainWalk](https://plainwalk.app/en/). Mac: [Unwall](https://unwall.app/). PlainWalk is a clean, Japanese-designed walking tracker that turns simple daily steps into a little doodle of a map (and animates it for you). For Mac, I will cheekely pass a webpage this time. Unwall is a lightweight web tool to get past paywall on sites such as Medium, NYT, and such."
+    },
+    {
+      "category": "NEWS",
+      "title": "World's Most Powerful Rocket Reaches Orbit",
+      "url": "https://interestingengineering.com/space/worlds-most-powerful-rocket-reaches-orbit-deploys-26-starlink-v3-satellites",
+      "note": "Starship reaches orbit for the first time!!!!! (and deploys 26 Starlink V3 satellites so the internet on Lošinj can be better)"
+    },
+    {
+      "category": "ZAGREB",
+      "title": "Što se zapravo krije u projektu novog Maksimira",
+      "url": "https://baustela.hr/novosti/vijesti/87766/dosli-smo-do-pdf-ova-koje-javnost-nije-mogla-procitati-evo-sto-se-zapravo-krije-u-projektu-novog-maksimira/vijest",
+      "note": "Links to literal architectural blueprints for the future Maksimir stadium. The inside seems much better than the outer (ugly) shell."
+    },
+    {
+      "category": "CROATIA",
+      "title": "Nekretnine i građevinarstvo u Hrvatskoj",
+      "url": "https://www.pokazatelji.hr/tema/nekretnine-i-gradevinarstvo",
+      "note": "A (really) detailed overview of the real estate and construction sector in Croatia."
+    },
+    {
+      "category": "TECH",
+      "title": "A dataset of datasets",
+      "url": "https://revolutionarygis.wordpress.com/",
+      "note": "A guy has been maintaining a blog of datasets on spatial analysis, digital mapping, and open-source geospatial tools. Years and years and years of data. Since anyone can do basic analysis with AI today, play around a bit."
+    },
+    {
+      "category": "MISC",
+      "title": "Bury the 'Words Are Violence' Cliché",
+      "url": "https://expression.fire.org/p/bury-the-words-are-violence-cliche",
+      "note": "An essay arguing against conflating speech with physical harm. Free speech should always be defended. (also have a look into what the FIRE organization does in general.)"
+    },
+    {
+      "category": "QUOTE",
+      "quote": "“If something burns your soul with purpose and desire, it's your duty to be reduced to ashes by it. Any other form of existence will be yet another dull book in the library of life.”",
+      "attribution": "— Charles Bukowski"
+    }
+  ]
+}

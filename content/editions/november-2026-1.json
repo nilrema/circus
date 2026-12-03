@@ -1,0 +1,75 @@
+{
+  "number": 7,
+  "slug": "november-2026-1",
+  "month": "November 2026",
+  "label": "NOVEMBER 1",
+  "eyebrow": "",
+  "archive_note": "November",
+  "title": "Never enough hope",
+  "description": "November 2026 edition of The Circus: Never enough hope. Long reads, books, films, apps, tech, and Zagreb finds.",
+  "seal": "seal-november-1",
+  "lede": "",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "Industrial Society and Its Future",
+      "url": "https://en.wikisource.org/wiki/Industrial_Society_and_Its_Future",
+      "note": "The manifesto of the famous Unabomber. I disagree with many things in this, but also agree with many. You always demonize the villains, but forget how intelligent they can be."
+    },
+    {
+      "category": "BOOK READ",
+      "title": "Norwegian Wood — Haruki Murakami",
+      "url": "https://www.goodreads.com/en/book/show/11297.Norwegian_Wood",
+      "note": "Very basic, I know, I know. But since this has become a bi-weekly post, I have to pull one from the archives as I didn't have time to complete the current book I am reading :)"
+    },
+    {
+      "category": "WATCH",
+      "title": "An NYC photo mystery",
+      "url": "https://youtu.be/FBeMrUWX73s?si=JiqKBLOTUPcvNV95&t=1",
+      "note": "I have been following this mystery for about a year now. Recently Rainbolt finally posted the full story. Never in a million years would I have guessed which video solved the mistery."
+    },
+    {
+      "category": "APP · MAC",
+      "title": "Todoist · Mac and iPhone",
+      "url": "https://www.todoist.com/",
+      "note": "Usually I'm not the person to reinvent the wheel when it comes to productivity apps, as Apple or Google or someone pretty much always has a good enough solution. But Todoist kind of grew on me. I use it for work and personal tasks now and it has become my go-to app for task management. Love the board view."
+    },
+    {
+      "category": "NEWS",
+      "title": "Doomslayer: HIV drug, drones, housing deregulation",
+      "url": "https://humanprogress.org/doomslayer-hiv-drug-drones-housing-deregulation/",
+      "note": "Not really a single piece of news, but a collection for people who think nothing good happens in the world. This is from a newsletter I am subscribed too. The whole Human Progress org does great work."
+    },
+    {
+      "category": "ZAGREB",
+      "title": "Croasan Zagreb",
+      "url": "https://www.journal.hr/lifestyle/gastro/croasan-zagreb/",
+      "note": "This might motivate my lady to at least open the next newsletter edition."
+    },
+    {
+      "category": "CROATIA",
+      "title": "99-year-old Dubrovnik man returns to university",
+      "url": "https://www.croatiaweek.com/99-year-old-dubrovnik-man-returns-to-university/",
+      "note": "Never too late, right? If this grandpa can do it, you can do great things too."
+    },
+    {
+      "category": "TECH",
+      "title": "HackerTube",
+      "url": "https://hackertube.org/",
+      "note": "The nerds reading this will know about HackerNews. Karpathy (google the master) asked Claude to make him a YouTube made entirely of videos recommended by HackerNews threads. This is good food for the brain."
+    },
+    {
+      "category": "MISC",
+      "title": "Keep Going",
+      "url": "https://www.jackfriks.com/keep-going",
+      "note": "To complete the positive note of this edition, this is a page dedicated solely to hopium."
+    },
+    {
+      "category": "QUOTE",
+      "quote": "“The way you vote, the way you live, the way you protest, the pressure you bring to bear on your government, has an impact way beyond your borders. That is your privilege, and your burden.\n\nIf you choose to use your status and influence to raise your voice on behalf of those who have no voice; if you choose to identify not only with the powerful, but with the powerless; if you retain the ability to imagine yourself into the lives of those who do not have your advantages, then it will not only be your proud families who celebrate your existence, but thousands and millions of people whose reality you have helped change. We do not need magic to change the world, we carry all the power we need inside ourselves already: we have the power to imagine better.”",
+      "attribution": "— J.K. Rowling"
+    }
+  ]
+}

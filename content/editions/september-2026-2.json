@@ -1,0 +1,74 @@
+{
+  "number": 4,
+  "slug": "september-2026-2",
+  "month": "September 2026",
+  "label": "SEPTEMBER 2",
+  "eyebrow": "",
+  "archive_note": "Second September",
+  "title": "Politics, economics, babies.",
+  "description": "September 2026 edition of The Circus: Politics, economics, babies.. Long reads, books, films, apps, tech, and Zagreb finds.",
+  "seal": "seal-september-2",
+  "lede": "More interesting stuff in September! Little interesting bits from the sea of noise.",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "The Pretence of Knowledge — Friedrich A. Hayek",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/lecture/",
+      "note": "This is a very long read. The talk itself emphasizes that imperfect knowledge can and will be a limiting factor in economics, but the I would just recommend this purely for the complex ideas and arguments Hayek presents."
+    },
+    {
+      "category": "BOOK READ",
+      "title": "The Anxious Generation",
+      "url": "https://www.goodreads.com/en/book/show/171681821-the-anxious-generation",
+      "note": "Everyone says everyone is always on their phone. Prove you are not and read about what always being on your phone will do to your children. After reading this, I am sure my kids will have very little screen time allowed. (Peter Thiel's kids get only 45 minutes per week)"
+    },
+    {
+      "category": "WATCH",
+      "title": "The Toyota x Cars movie collab",
+      "url": "https://www.youtube.com/watch?v=9TtjhysLau0",
+      "note": "A legendary moment was recreated. Couldn't believe it when I first saw it."
+    },
+    {
+      "category": "APP · MAC / IPHONE",
+      "title": "OpenLogi (Mac) & Final Cut Camera (iPhone)",
+      "note": "Mac: [OpenLogi](https://openlogi.org/). iPhone: [Final Cut Camera](https://apps.apple.com/us/app/final-cut-camera/id6469552837). For the Mac - an open source alternative to Logitech's proprietary bloatware. For the iPhone - a professional camera app for high-quality video and audio straight from Apple."
+    },
+    {
+      "category": "NEWS",
+      "title": "Apple Music Hall Opens in London.",
+      "url": "https://www.apple.com/newsroom/2026/09/apple-opens-apple-music-hall-a-state-of-the-art-live-music-venue-in-london/",
+      "note": "Absolutely wonderful design by Apple. Looks like a place a speech in Dune would be filmed."
+    },
+    {
+      "category": "ZAGREB",
+      "title": "ZET adding Contactless payments soon.",
+      "url": "https://www.croatiaweek.com/zagreb-zet-contactless-bank-card-tickets/",
+      "note": "Fucking finally. Good job by Senf."
+    },
+    {
+      "category": "CROATIA",
+      "title": "Most Popular Baby Names in Croatia",
+      "url": "https://www.index.hr/mame/clanak/objavljena-najpopularnija-imena-za-bebe-u-hrvatskoj-luka-vise-nije-prvi/2837513.aspx",
+      "note": "Shoutout Boohby."
+    },
+    {
+      "category": "TECH",
+      "title": "Petabit: Meta’s Transoceanic Subsea Cable",
+      "url": "https://engineering.fb.com/2026/09/21/connectivity/petal-petabit-transoceanic-subsea-cable/",
+      "note": "If Apple opening fully fledged music halls isn't enough for you to understand that big tech companies can do whatever they wish, Meta buidling a revolutionary subsea cable will definitely surprise you. This will surely aid them in surveilance."
+    },
+    {
+      "category": "MISC",
+      "title": "Status Competition, Elites, and Democratic Socialists",
+      "url": "https://thedispatch.com/article/status-competition-elites-democratic-socialists/",
+      "note": "A great quote that summarizes this piece nicely is \"The objective should be to multiply independent arenas in which people can succeed.\" This isn't a long read and I highly recommend it."
+    },
+    {
+      "category": "QUOTE",
+      "quote": "“The world is full of people suffering from the effects of their own unlived life. They become bitter, critical, or rigid, not because the world is cruel to them, but because they have betrayed their own inner possibilities. The artist who never makes art becomes cynical about those who do. The lover who never risks loving mocks romance. The thinker who never commits to a philosophy sneers at belief itself. And yet, all of them suffer, because deep down they know: the life they mock is the life they were meant to live.”",
+      "attribution": "— Carl Jung"
+    }
+  ]
+}

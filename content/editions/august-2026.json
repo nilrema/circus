@@ -1,0 +1,79 @@
+{
+  "number": 2,
+  "slug": "august-2026",
+  "month": "August 2026",
+  "label": "",
+  "eyebrow": "",
+  "archive_note": "August",
+  "title": "Complex Systems, Mating Strategies, & Pursuit of Greatness",
+  "description": "August 2026 edition of The Circus: #02 — Complex Systems, Mating Strategies, & Pursuit of Greatness. Long reads, books, films, apps, tech, and…",
+  "seal": "seal-august",
+  "lede": "Finding the genuinely interesting acts amid all the spectacle. Creating an intentional curation in a sea of noise.",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "How Complex Systems Fail",
+      "url": "https://how.complexsystems.fail/",
+      "note": "A concise, foundational paper by Richard I. Cook on why complex systems inherently run in degraded states and why catastrophe requires multiple independent breakdowns."
+    },
+    {
+      "category": "BOOK",
+      "title": "The Evolution of Desire: Strategies of Human Mating — David Buss",
+      "url": "https://www.goodreads.com/book/show/27491.The_Evolution_Of_Desire",
+      "note": "Dissecting how evolutionary pressures shaped human mate preferences, short-term vs. long-term strategies, jealousy, and sexual selection across cultures."
+    },
+    {
+      "category": "WATCH",
+      "title": "How citizens declared their nationality in Yugoslavia, 1971",
+      "url": "https://www.youtube.com/watch?v=VNcKj-SyLec",
+      "note": "Archival footage from the 1971 Yugoslav census where ordinary people on the street explain what nationality they identify with. A look into regional identity and history before everything changed."
+    },
+    {
+      "category": "APP",
+      "title": "Screen Recording & Daily Film: [Recordly (Mac)](https://recordly.dev/) & [Roll Camera (iPhone)](https://apps.apple.com/hr/app/roll-camera-fresh-film-daily/id6757470454)",
+      "note": "On Mac, Recordly is a snappy screen recording tool tailored for product demos, walkthroughs, and snappy clips with automatic zoom animations and clean styling.\n\nOn iPhone, Roll Camera brings back the charm of disposable cameras by giving you a fresh roll of film every day and developing the shots into analog looks."
+    },
+    {
+      "category": "NEWS",
+      "title": "Israel Exposed (@xIsraelExposedx)",
+      "url": "https://x.com/xIsraelExposedx",
+      "note": "An account documenting war crimes. I will not say who committed the crimes, see for yourself."
+    },
+    {
+      "category": "ZAGREB",
+      "title": "Rekonstrukcija Selske i Horvaćanske",
+      "url": "https://www.jutarnji.hr/vijesti/zagreb/rekonstrukcija-selske-i-horvacanske-bus-traka-novo-stajaliste-vise-zelenila-15740242",
+      "note": "Shit news from Zagreb. The Horvaćanska-Selska intersection is being rebuilt with fewer space for cars."
+    },
+    {
+      "category": "CROATIA",
+      "title": "250-Year-Old Restored Stone House in Istria",
+      "url": "https://magme.hr/ova-gotovo-250-godina-stara-kamena-kuca-u-istri-nudi-odmor-uz-vrhunsku-gastronomiju-i-prirodu/",
+      "note": "A beautiful villa run by Anna and Matt, two foreigners who restored the house and are doing wonderful things with it."
+    },
+    {
+      "category": "TECH",
+      "title": "The Everything Machine — Phone",
+      "url": "https://everythingmachine.io/phone/?ueid=700e7a19033b3e05077d537e4201fb84&utm_source=Sailthru&utm_medium=email&utm_campaign=2026-08-01%20Installer%20138&utm_term=Installer",
+      "note": "A clever and playful browser-based walkthrough on how the basic parts of the phone work."
+    },
+    {
+      "category": "MISC",
+      "title": "In Pursuit of Greatness",
+      "url": "https://jayalto.substack.com/p/we-need-more-people-who-are-unapologetically?triedRedirect=true",
+      "note": "I cannot recommend Jay Alto's work enough. Truly inspirational writing."
+    },
+    {
+      "category": "QUOTE",
+      "quote": "\"If the highest aim of a captain were to preserve his ship, he would keep it in port forever.\"",
+      "attribution": "— Thomas Aquinas",
+      "size": "lg",
+      "extra": {
+        "quote": "\"You pity the moth confusing a lamp for the moon, yet here you are confusing a screen for the world.\"",
+        "attribution": "— Jay Alto"
+      }
+    }
+  ]
+}

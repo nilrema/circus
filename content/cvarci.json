@@ -1,0 +1,60 @@
+{
+  "updated": "18 NOVEMBER 2026",
+  "items": [
+    {
+      "index": "05",
+      "date": "18 NOVEMBER 2026",
+      "category": "PSYCHOLOGY",
+      "title": "Heuristics That Almost Always Work",
+      "url": "https://www.astralcodexten.com/p/heuristics-that-almost-always-work",
+      "source": {
+        "name": "ASTRAL CODEX TEN",
+        "url": "https://www.astralcodexten.com/p/heuristics-that-almost-always-work"
+      }
+    },
+    {
+      "index": "04",
+      "date": "18 NOVEMBER 2026",
+      "category": "NEWS",
+      "title": "Ten Days, 175 Years",
+      "url": "https://www.nytimes.com/interactive/2026/11/16/magazine/ten-days-175-years.html?unlocked_article_code=1.RVE.GHGy.VKahM8FCPg9s&smid=url-share",
+      "source": {
+        "name": "THE NEW YORK TIMES",
+        "url": "https://www.nytimes.com/interactive/2026/11/16/magazine/ten-days-175-years.html?unlocked_article_code=1.RVE.GHGy.VKahM8FCPg9s&smid=url-share"
+      }
+    },
+    {
+      "index": "03",
+      "date": "18 NOVEMBER 2026",
+      "category": "POLITICS",
+      "title": "The Islamic World Is Silent on Its History of Slavery",
+      "url": "https://www.telegraph.co.uk/news/2025/11/15/the-islamic-world-silent-on-its-history-of-slavery/?WT.mc_id=tmgoff_tw_post_on-its-history-of-slavery/",
+      "source": {
+        "name": "THE TELEGRAPH",
+        "url": "https://www.telegraph.co.uk/news/2025/11/15/the-islamic-world-silent-on-its-history-of-slavery/?WT.mc_id=tmgoff_tw_post_on-its-history-of-slavery/"
+      }
+    },
+    {
+      "index": "02",
+      "date": "18 NOVEMBER 2026",
+      "category": "SOCIAL",
+      "title": "The Parents Who Never Stop Tracking Their Kids",
+      "url": "https://unwall.app/www.theatlantic.com/magazine/2026/12/location-tracking-apps-parental-surveillance/689031/",
+      "source": {
+        "name": "THE ATLANTIC",
+        "url": "https://unwall.app/www.theatlantic.com/magazine/2026/12/location-tracking-apps-parental-surveillance/689031/"
+      }
+    },
+    {
+      "index": "01",
+      "date": "18 NOVEMBER 2026",
+      "category": "NEWS",
+      "title": "The Brilliant Colors of Human Progress",
+      "url": "https://newsletter.humanprogress.org/p/the-brilliant-colors-of-human-progress?redirect=app-store-no-desktop&inbox=true",
+      "source": {
+        "name": "HUMAN PROGRESS NEWSLETTER",
+        "url": "https://newsletter.humanprogress.org/p/the-brilliant-colors-of-human-progress?redirect=app-store-no-desktop&inbox=true"
+      }
+    }
+  ]
+}

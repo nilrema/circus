@@ -1,0 +1,74 @@
+{
+  "number": 1,
+  "slug": "july-2026",
+  "month": "July 2026",
+  "label": "",
+  "eyebrow": "",
+  "archive_note": "July",
+  "title": "Peopling, MSG Surveillance, & Modern Sensitivity",
+  "description": "July 2026 edition of The Circus: #01 — Peopling, MSG Surveillance, & Modern Sensitivity. Long reads, books, films, apps, tech, and Zagreb finds.",
+  "seal": "seal-july",
+  "lede": "Finding the genuinely interesting acts amid all the spectacle. Creating an intentional curation in a sea of noise.",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "The Essence of Peopling",
+      "url": "https://ribbonfarm.com/2015/04/08/the-essence-of-peopling/",
+      "note": "A long read on ribbonfarm exploring the concept and dynamics of peopling."
+    },
+    {
+      "category": "BOOK",
+      "title": "The Coddling of the American Mind",
+      "note": "A great book that explains how the modern society has become too sensitive to basic things like speech."
+    },
+    {
+      "category": "WATCH",
+      "title": "Real estate price growth in Croatia",
+      "url": "https://www.youtube.com/watch?v=5oqdmZ9pFJg",
+      "note": "A video about what’s troubling the young (and the old) in our country. The video is just a summary of the article mentioned and linked in the description of the video. I highly suggest reading the article."
+    },
+    {
+      "category": "APP",
+      "title": "Dictation & Financial Tools: [Parrot (Mac)](https://github.com/digimata/parrot/releases) & [Quartr (iPhone)](https://apps.apple.com/hr/app/quartr-financial-research/id1552412128)",
+      "note": "For the more tech savvy audience, the Mac app is a dictation app available through GitHub. It maps to your fn button and inserts whatever you say to wherever your cursor is. Might sound like it is not useful, but try it.\n\nThe iPhone app is a financial reporting app. If you are ever interested in the financial reports of a company, the app has transcripts, audio, PDFs etc. of the reports. The most useful feature is a calendar of when the reports are coming, so you know when there will be stock movements for a certain company."
+    },
+    {
+      "category": "NEWS",
+      "title": "Madison Square Garden Surveillance Machine",
+      "url": "https://www.wired.com/story/madison-square-garden-jim-dolan-surveillance-machine/",
+      "note": "MSG, the most famous sports arena in the US, recently sued “Wired” magazine for its report on the surveillance machine in the arena. Wired decided to remove the paywall so anyone can read about it."
+    },
+    {
+      "category": "ZAGREB",
+      "title": "CineStar Novi Zagreb refresh",
+      "url": "https://www.journal.hr/kultura/film-kazaliste-tv/cinestar-novi-zagreb-obnovljen/",
+      "note": "The forgotten CineStar has been refreshed. I’ve already tested it (watched Spiderman) and the change is noticable. They now have a lot of payment kiosks at the entrance which is a huge plus for me."
+    },
+    {
+      "category": "CROATIA",
+      "title": "A school turned into a villa in Podstrana",
+      "url": "https://www.journal.hr/lifestyle/interijeri/villa-petra-stara-skola-podstrana/",
+      "note": "Even though the style of the villa is not what I prefer, I think this project turned out great. Cool idea, good execution."
+    },
+    {
+      "category": "TECH",
+      "title": "Knockoff Extension",
+      "url": "https://knockoff.co/?ueid=700e7a19033b3e05077d537e4201fb84&utm_source=Sailthru&utm_medium=email&utm_campaign=2026-07-11%20Installer%20135&utm_term=Installer",
+      "note": "This is kind of niche, but things in this category will probably mostly be niche. It’s a browser extension to block the unknown ching chong brands when you’re browsing Amazon."
+    },
+    {
+      "category": "MISC",
+      "title": "Web Design Museum",
+      "url": "https://www.webdesignmuseum.org",
+      "note": "A VERY cool website. I am not the nostalgic type, but I’m thankful to the people documenting this."
+    },
+    {
+      "category": "QUOTE",
+      "quote": "\"And I have seen boys like these, younger than these, their arms torn out, their legs ripped off. But there isn't nothin' like the sight of an amputated spirit; there is no prosthetic for that.\"",
+      "attribution": "— Scent of a Woman",
+      "size": "lg"
+    }
+  ]
+}
