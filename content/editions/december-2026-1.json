@@ -1,0 +1,75 @@
+{
+  "number": 9,
+  "slug": "december-2026-1",
+  "month": "December 2026",
+  "label": "DECEMBER 1",
+  "eyebrow": "",
+  "archive_note": "December",
+  "title": "You gotta do something",
+  "description": "December 2026 edition of The Circus: You gotta do something. Long reads, books, films, apps, tech, and Zagreb finds.",
+  "seal": "seal-star-9",
+  "lede": "",
+  "status": "published",
+  "footer_accent": "stay hungry, stay foolish",
+  "items": [
+    {
+      "category": "LONG READ",
+      "title": "Gigawatts for Europe",
+      "url": "https://www.worksinprogress.news/p/gigawatts-for-europe?redirect=app-store-no-desktop&inbox=true&triedRedirect=true",
+      "note": "A good analysis of the current state of the hardware/energy potential of Europe and how the regulatory state prevents it from being a competitor in, well, anything."
+    },
+    {
+      "category": "BOOK READ",
+      "title": "Protocols — Andrew Huberman",
+      "url": "https://www.goodreads.com/book/show/214151287-protocols",
+      "note": "Huberman has a book now! Still in progress with this one (it's very long). You'll like it if you like the podcast."
+    },
+    {
+      "category": "WATCH",
+      "title": "The Kuleshov effect",
+      "url": "https://youtu.be/-gitexWSLlg?si=beXJ4XFfB_wFM6BG",
+      "note": "A thing called “the Kuleshov effect”, explained. Shoutout Ryan Gosling!!\n\nAlso, a live concert in the new Apple Music Hall ([watch it here](https://youtu.be/QoPC5oP98YY?si=f1oQncyIT0clHbi7)) — you can find great full length concerts on YouTube in general."
+    },
+    {
+      "category": "APP · MAC",
+      "title": "Choclift",
+      "url": "https://choclift.com/",
+      "note": "This seemed like a gimmick to me at first, but I tried doing it at work and, honestly, it's kind of cool."
+    },
+    {
+      "category": "NEWS",
+      "title": "Pornhub's 2026 Year in Review",
+      "url": "https://www.pornhub.com/insights/2026-year-in-review",
+      "note": "Gonna sneak this into news. The yearly review is here! There is some interesting new stuff in there (love the comparison across age groups and genders). An (un)expected category rose 33 places this year."
+    },
+    {
+      "category": "ZAGREB",
+      "title": "Who performed at Zagreb's New Year's Eve over the last 12 years",
+      "url": "https://www.index.hr/magazin/clanak/sjecate-li-se-tko-je-sve-nastupao-na-zagrebackom-doceku-posljednjih-12-godina/2866206.aspx",
+      "note": "In light of the new (expensive) performers for this year's NYE celebrations, a look back through the years. Zagreb kinda always has meh performers."
+    },
+    {
+      "category": "CROATIA",
+      "title": "International music stars in Croatia in 2027",
+      "url": "https://www.croatiaweek.com/international-music-stars-croatia-2027/",
+      "note": "A guide for concerts next year."
+    },
+    {
+      "category": "TECH",
+      "title": "3Blue1Brown on how close ML and information theory really are",
+      "url": "https://youtu.be/l6DKRf-fAAM?si=EeCgPVOXn9HtBv54",
+      "note": "A great three part series from 3B1B on the closeness of ML and information theory."
+    },
+    {
+      "category": "MISC",
+      "title": "The art of asking questions",
+      "url": "https://sublimeinternet.substack.com/p/the-art-of-asking-questions",
+      "note": "Stay curious!"
+    },
+    {
+      "category": "QUOTE",
+      "quote": "“What worked for me is, you gotta do something. You ever meet somebody that don't do nothing? You meet somebody that don't do nothing... they don't do nothing. They don't date. They don't do drugs. They don't play checkers. They don't do nothing. How long do you like those people for? You don't.\n\nI like people with a little bit of edge to them. They gotta do something. If you tell me, “I don't like alcoholics, but I love heroin,” I'm in. If you tell me you suck toes for breakfast, I'm in.\n\nYou got to do something.”",
+      "attribution": "— Joey Diaz"
+    }
+  ]
+}

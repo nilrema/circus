@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            var mode = 'system';
+            try { mode = localStorage.getItem('circus-theme') || 'system'; } catch (e) {}
+            var dark = mode === 'dark' ||
+                (mode === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+            d.setAttribute('data-theme', dark ? 'dark' : 'light');
+            d.setAttribute('data-theme-mode', mode);
+            window.setTimeout(function () {
+                if (!d.hasAttribute('data-js-ready')) { d.classList.remove('js'); }
+            }, 2000);
+        })();
+    </script>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+    <title>#09 — You gotta do something — The Circus</title>
+    <meta name="description" content="December 2026 edition of The Circus: You gotta do something. Long reads, books, films, apps, tech, and Zagreb finds.">
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=4165c51fae">
+    <link rel="icon" href="../assets/favicon.ico?v=4165c51fae" sizes="16x16 32x32 48x48">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=4165c51fae">
+    <link rel="stylesheet" href="../assets/styles.css?v=4165c51fae">
+    <script src="../assets/editions.js?v=4165c51fae" defer></script>
+    <script src="../assets/site.js?v=4165c51fae" defer></script>
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="The Circus">
+    <meta property="og:title" content="#09 — You gotta do something">
+    <meta property="og:description" content="December 2026 edition of The Circus: You gotta do something. Long reads, books, films, apps, tech, and Zagreb finds.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="#09 — You gotta do something">
+    <meta name="twitter:description" content="December 2026 edition of The Circus: You gotta do something. Long reads, books, films, apps, tech, and Zagreb finds.">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <svg class="seal-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<symbol id="seal-star-9" viewBox="0 0 1000 1000"><g transform="translate(500 500) scale(1.22) translate(-500 -500)"><g transform="translate(500, 500) rotate(0)"><g transform="scale(1.387755102040816)"><g transform="rotate(0) scale(1)"><path d="M 245 0 C 245 0, 142.65847744427302 46.35254915624211, 142.65847744427302 46.35254915624211 C 142.65847744427302 46.35254915624211, 198.20916362186213 144.00738681165592, 198.20916362186213 144.00738681165592 C 198.20916362186213 144.00738681165592, 88.16778784387097 121.35254915624212, 88.16778784387097 121.35254915624212 C 88.16778784387097 121.35254915624212, 75.70916362186213 233.0088464923126, 75.70916362186213 233.0088464923126 C 75.70916362186213 233.0088464923126, 9.184850993605149e-15 150, 9.184850993605149e-15 150 C 9.184850993605149e-15 150, -75.7091636218621 233.00884649231264, -75.7091636218621 233.00884649231264 C -75.7091636218621 233.00884649231264, -88.16778784387095 121.35254915624212, -88.16778784387095 121.35254915624212 C -88.16778784387095 121.35254915624212, -198.2091636218621 144.00738681165595, -198.2091636218621 144.00738681165595 C -198.2091636218621 144.00738681165595, -142.65847744427302 46.35254915624213, -142.65847744427302 46.35254915624213 C -142.65847744427302 46.35254915624213, -245 3.0003846579110155e-14, -245 3.0003846579110155e-14 C -245 3.0003846579110155e-14, -142.65847744427305 -46.35254915624209, -142.65847744427305 -46.35254915624209 C -142.65847744427305 -46.35254915624209, -198.20916362186213 -144.0073868116559, -198.20916362186213 -144.0073868116559 C -198.20916362186213 -144.0073868116559, -88.16778784387098 -121.3525491562421, -88.16778784387098 -121.3525491562421 C -88.16778784387098 -121.3525491562421, -75.70916362186215 -233.0088464923126, -75.70916362186215 -233.0088464923126 C -75.70916362186215 -233.0088464923126, -2.7554552980815446e-14 -150, -2.7554552980815446e-14 -150 C -2.7554552980815446e-14 -150, 75.70916362186207 -233.00884649231264, 75.70916362186207 -233.00884649231264 C 75.70916362186207 -233.00884649231264, 88.16778784387094 -121.35254915624213, 88.16778784387094 -121.35254915624213 C 88.16778784387094 -121.35254915624213, 198.2091636218621 -144.00738681165598, 198.2091636218621 -144.00738681165598 C 198.2091636218621 -144.00738681165598, 142.65847744427302 -46.35254915624215, 142.65847744427302 -46.35254915624215 C 142.65847744427302 -46.35254915624215, 245 -6.000769315822031e-14, 245 -6.000769315822031e-14 Z" fill="#FF0000" stroke="#000000" stroke-width="12" stroke-linejoin="round"/></g></g></g></g></symbol>
+    </svg>
+
+    <div class="page">
+        <div class="container">
+            <div class="shell">
+                <aside class="rail">
+
+            <header class="masthead">
+                <svg class="masthead-svg" width="220" height="220" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <circle class="masthead-ring masthead-ring--outer" cx="150" cy="150" r="140" stroke-width="3"/>
+                    <circle class="masthead-ring masthead-ring--inner" cx="150" cy="150" r="80" stroke-width="2"/>
+                    <circle class="masthead-disc" cx="150" cy="150" r="70"/>
+
+                    <g class="spinning-ring">
+                        <defs>
+                            <path id="topCircle" d="M 30, 150 A 120, 120 0 0, 1 270, 150" fill="none"/>
+                            <path id="bottomCircle" d="M 270, 150 A 120, 120 0 0, 1 30, 150" fill="none"/>
+                        </defs>
+
+                        <text class="masthead-arc">
+                            <textPath href="#topCircle" startOffset="50%" text-anchor="middle"> LONG READ  •  BOOK  •  WATCH  •  APP  •  TECH </textPath>
+                        </text>
+
+                        <text class="masthead-arc">
+                            <textPath href="#bottomCircle" startOffset="50%" text-anchor="middle"> NEWS  •  ZAGREB  •  CROATIA  •  MISC •  QUOTE </textPath>
+                        </text>
+                    </g>
+
+                    <g class="wordmark">
+                        <text class="masthead-word" x="150" y="145" text-anchor="middle">THE</text>
+                        <text class="masthead-word" x="150" y="170" text-anchor="middle">CIRCUS</text>
+                    </g>
+                </svg>
+            </header>
+                <a class="rail-back" href="../index.html">← BACK TO ARCHIVE</a>
+                <a class="rail-stream-link" href="../cvarci.html">WEEKLY NOTES · ČVARCI →</a>
+                <nav class="edition-nav" data-edition-nav aria-label="Other editions"></nav>
+                    <div class="rail-foot">
+                        <button type="button" class="bar-btn" data-search-open aria-haspopup="dialog">SEARCH <kbd>/</kbd></button>
+                        <button type="button" class="bar-btn" data-theme-toggle aria-label="Colour theme: auto">AUTO</button>
+                    </div>
+                    <p class="rail-colophon">EST. 2026 · ZAGREB</p>
+                </aside>
+
+                <div class="content">
+
+            <h1 class="visually-hidden">The Circus — #09 — You gotta do something</h1>
+
+            <main id="main">
+
+                <div class="edition-mark">
+                    <svg class="seal-svg" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false">
+                    <use href="#seal-star-9"></use>
+                    </svg>
+                    <p class="edition-number">EDITION No. 09 · DECEMBER 1</p>
+                </div>
+
+            <div class="sections">
+        <section class="section reveal">
+            <p class="eyebrow">LONG READ</p>
+            <h2 class="section-title"><a href="https://www.worksinprogress.news/p/gigawatts-for-europe?redirect=app-store-no-desktop&amp;inbox=true&amp;triedRedirect=true" rel="noopener noreferrer" target="_blank">Gigawatts for Europe</a></h2>
+            <p class="copy">A good analysis of the current state of the hardware/energy potential of Europe and how the regulatory state prevents it from being a competitor in, well, anything.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">BOOK READ</p>
+            <h2 class="section-title"><a href="https://www.goodreads.com/book/show/214151287-protocols" rel="noopener noreferrer" target="_blank">Protocols — Andrew Huberman</a></h2>
+            <p class="copy">Huberman has a book now! Still in progress with this one (it's very long). You'll like it if you like the podcast.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">WATCH</p>
+            <h2 class="section-title"><a href="https://youtu.be/-gitexWSLlg?si=beXJ4XFfB_wFM6BG" rel="noopener noreferrer" target="_blank">The Kuleshov effect</a></h2>
+            <p class="copy">A thing called “the Kuleshov effect”, explained. Shoutout Ryan Gosling!!<br><br>Also, a live concert in the new Apple Music Hall (<a href="https://youtu.be/QoPC5oP98YY?si=f1oQncyIT0clHbi7" rel="noopener noreferrer" target="_blank">watch it here</a>) — you can find great full length concerts on YouTube in general.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">APP · MAC</p>
+            <h2 class="section-title"><a href="https://choclift.com/" rel="noopener noreferrer" target="_blank">Choclift</a></h2>
+            <p class="copy">This seemed like a gimmick to me at first, but I tried doing it at work and, honestly, it's kind of cool.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">NEWS</p>
+            <h2 class="section-title"><a href="https://www.pornhub.com/insights/2026-year-in-review" rel="noopener noreferrer" target="_blank">Pornhub's 2026 Year in Review</a></h2>
+            <p class="copy">Gonna sneak this into news. The yearly review is here! There is some interesting new stuff in there (love the comparison across age groups and genders). An (un)expected category rose 33 places this year.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">ZAGREB</p>
+            <h2 class="section-title"><a href="https://www.index.hr/magazin/clanak/sjecate-li-se-tko-je-sve-nastupao-na-zagrebackom-doceku-posljednjih-12-godina/2866206.aspx" rel="noopener noreferrer" target="_blank">Who performed at Zagreb's New Year's Eve over the last 12 years</a></h2>
+            <p class="copy">In light of the new (expensive) performers for this year's NYE celebrations, a look back through the years. Zagreb kinda always has meh performers.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">CROATIA</p>
+            <h2 class="section-title"><a href="https://www.croatiaweek.com/international-music-stars-croatia-2027/" rel="noopener noreferrer" target="_blank">International music stars in Croatia in 2027</a></h2>
+            <p class="copy">A guide for concerts next year.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">TECH</p>
+            <h2 class="section-title"><a href="https://youtu.be/l6DKRf-fAAM?si=EeCgPVOXn9HtBv54" rel="noopener noreferrer" target="_blank">3Blue1Brown on how close ML and information theory really are</a></h2>
+            <p class="copy">A great three part series from 3B1B on the closeness of ML and information theory.</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">MISC</p>
+            <h2 class="section-title"><a href="https://sublimeinternet.substack.com/p/the-art-of-asking-questions" rel="noopener noreferrer" target="_blank">The art of asking questions</a></h2>
+            <p class="copy">Stay curious!</p>
+        </section>
+        <section class="section reveal">
+            <p class="eyebrow">QUOTE</p>
+            <blockquote class="quote"><p>“What worked for me is, you gotta do something. You ever meet somebody that don't do nothing? You meet somebody that don't do nothing... they don't do nothing. They don't date. They don't do drugs. They don't play checkers. They don't do nothing. How long do you like those people for? You don't.<br><br>I like people with a little bit of edge to them. They gotta do something. If you tell me, “I don't like alcoholics, but I love heroin,” I'm in. If you tell me you suck toes for breakfast, I'm in.<br><br>You got to do something.”</p></blockquote>
+            <p class="quote-attribution">— Joey Diaz</p>
+        </section>
+            </div>
+
+            </main>
+
+            <footer class="site-footer">
+                <p>
+                    have something cool? send me a text<br>
+                    <span class="accent">stay hungry, stay foolish</span>
+                </p>
+            </footer>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
